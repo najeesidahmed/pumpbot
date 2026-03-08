@@ -1,0 +1,4 @@
+.env
+node_modules/
+wallet_report.json
+strategy_config.json
